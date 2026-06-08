@@ -1,0 +1,8 @@
+Wat heb ik geleerd over git? Sinds het begin van de lessen hierover heb ik geleerd (via ubuntu);
+- Git repositories maken, clonen, verwijderen en updaten
+- Branches maken en zien
+- Commits maken met een goed en duidelijk bericht/beschrijving
+- Commits stagen voor een push
+- Pushen naar repos, pullen vanaf repos
+
+Bas
