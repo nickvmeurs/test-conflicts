@@ -1,6 +1,8 @@
-Wat heb ik geleerd over git? Sinds het begin van de lessen hierover heb ik geleerd (via ubuntu);
+Sinds het begin van de lessen hierover hebben wij geleerd (via ubuntu);
 - Git repo's te maken, clonen, verwijderen en updaten
 - Branches maken, zien en verwijderen
 - Commits maken met een fatsoenlijk bericht/beschrijving
 - Commits stagen voor een push
 - Pushen naar repos, pullen vanaf repos
+- PHP websites hosten
+- PHP websites verbinden met databases
